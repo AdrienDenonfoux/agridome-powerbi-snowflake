@@ -1,0 +1,79 @@
+-- ============================================================
+-- AgriDôme | 58 — Supervision ventes cloud (lecture seule)
+-- ============================================================
+-- Exécuter les blocs séparément avec un rôle ayant accès aux objets.
+-- Aucun CALL de traitement, aucune modification de données ni de tâche.
+-- ============================================================
+
+-- A. Configuration actuelle.
+SHOW TASKS LIKE 'TASK_VENTES_CLOUD' IN SCHEMA AGRIDOME_CORE.CLOUD_PREP;
+
+-- B. Historique récent et mode de déclenchement.
+-- SCHEDULE = planifié ; EXECUTE_TASK = déclenché par commande.
+-- Pour isoler le passage de validation, décommenter le filtre QUERY_ID.
+-- Si le passage est trop ancien, consulter l’historique dans Snowsight
+-- ou SNOWFLAKE.ACCOUNT_USAGE.TASK_HISTORY avec les droits nécessaires.
+SELECT NAME, STATE, SCHEDULED_FROM, SCHEDULED_TIME, QUERY_START_TIME,
+       COMPLETED_TIME, DATEDIFF('second', QUERY_START_TIME, COMPLETED_TIME) AS DUREE_S,
+       QUERY_ID, ERROR_CODE, ERROR_MESSAGE
+FROM TABLE(AGRIDOME_CORE.INFORMATION_SCHEMA.TASK_HISTORY(
+    TASK_NAME => 'TASK_VENTES_CLOUD', RESULT_LIMIT => 100))
+WHERE DATABASE_NAME = 'AGRIDOME_CORE' AND SCHEMA_NAME = 'CLOUD_PREP'
+-- AND QUERY_ID = '01c87d7f-0002-6da4-0002-f05200355042'
+ORDER BY SCHEDULED_TIME DESC;
+
+-- C. Capture et alimentation MART : RUN_ID distinct à chaque étape.
+-- Les horodatages aident au rapprochement, mais ne sont pas une clé de jointure.
+SELECT RUN_ID, STARTED_AT, FINISHED_AT, STATUT,
+       MACHINES_EXPOSEES, PIECES_EXPOSEES, MACHINES_CAPTUREES, PIECES_CAPTUREES,
+       BILAN, ERROR_MESSAGE
+FROM AGRIDOME_CORE.AUDIT.CLOUD_CAPTURE_RUNS
+ORDER BY STARTED_AT DESC LIMIT 20;
+
+SELECT RUN_ID, STARTED_AT, FINISHED_AT, STATUT, MACHINES_CORE, PIECES_CORE,
+       MACHINES_INSEREES, PIECES_INSEREES, MACHINES_MISES_A_JOUR,
+       PIECES_MISES_A_JOUR, BILAN, ERROR_MESSAGE
+FROM AGRIDOME_CORE.AUDIT.CLOUD_MART_RUNS
+ORDER BY STARTED_AT DESC LIMIT 20;
+
+-- D. File : tous les états, puis détail des fichiers les plus récents.
+SELECT FLUX, ETAT_TRAITEMENT, COUNT(*) AS NB_LIGNES,
+       MIN(CAPTURED_AT) AS PREMIERE_CAPTURE, MAX(CAPTURED_AT) AS DERNIERE_CAPTURE
+FROM AGRIDOME_RAW.CLOUD_BUFFER.STREAM_INBOX
+GROUP BY FLUX, ETAT_TRAITEMENT ORDER BY FLUX, ETAT_TRAITEMENT;
+
+SELECT FLUX, SOURCE_FILENAME, ETAT_TRAITEMENT, COUNT(*) AS NB_LIGNES,
+       MAX(CAPTURED_AT) AS DERNIERE_CAPTURE
+FROM AGRIDOME_RAW.CLOUD_BUFFER.STREAM_INBOX
+GROUP BY FLUX, SOURCE_FILENAME, ETAT_TRAITEMENT
+ORDER BY DERNIERE_CAPTURE DESC LIMIT 50;
+
+-- E. Lignes encore visibles dans les streams (SELECT ne les consomme pas).
+SELECT 'AZURE_MACHINES' AS FLUX, SOURCE_FICHIER, COUNT(*) AS NB_LIGNES_STREAM
+FROM AGRIDOME_RAW.AZURE_INGESTION.STR_AZURE_VENTES_MACHINES
+GROUP BY SOURCE_FICHIER
+UNION ALL
+SELECT 'GCP_PIECES', SOURCE_FICHIER, COUNT(*)
+FROM AGRIDOME_RAW.GCP_INGESTION.STR_GCS_VENTES_PIECES
+GROUP BY SOURCE_FICHIER
+ORDER BY FLUX, SOURCE_FICHIER;
+
+-- F. Volumes et unicité. Référence du dernier test : 614 / 3459.
+SELECT 'CORE' AS COUCHE, 'MACHINES' AS FLUX, COUNT(*) AS NB_LIGNES,
+       COUNT(DISTINCT VENTE_ID) AS NB_CLES_DISTINCTES
+FROM AGRIDOME_CORE.VENTES.VENTES_MACHINES
+UNION ALL
+SELECT 'CORE', 'PIECES', COUNT(*), COUNT(DISTINCT LIGNE_ID)
+FROM AGRIDOME_CORE.VENTES.VENTES_PIECES
+UNION ALL
+SELECT 'MART', 'MACHINES', COUNT(*), COUNT(DISTINCT VENTE_ID)
+FROM AGRIDOME_MART.VENTES.FACT_VENTES_MACHINES
+UNION ALL
+SELECT 'MART', 'PIECES', COUNT(*), COUNT(DISTINCT LIGNE_ID)
+FROM AGRIDOME_MART.VENTES.FACT_VENTES_PIECES
+ORDER BY COUCHE, FLUX;
+
+-- Lecture : un passage à vide réussi est normal sans nouveau lot.
+-- Des rejets dans la file ne sont pas forcément un échec de la tâche.
+-- Si un passage est en cours, refaire les contrôles après sa fin.
+-- En cas d'échec, consulter ERROR_MESSAGE avant toute relance.

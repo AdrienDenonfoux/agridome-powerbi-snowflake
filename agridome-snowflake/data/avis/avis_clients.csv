@@ -1,0 +1,903 @@
+avis_id;date_avis;client_id;concession_id;source;note;texte
+AV00001;2025-11-30;CLI00053;C03;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00002;2025-03-17;CLI00371;C02;Google;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00003;2022-09-11;CLI00249;C03;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00004;2025-12-31;CLI00305;C01;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00005;2024-01-31;CLI00346;C01;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00006;2023-07-16;CLI00230;C03;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00007;2025-09-18;CLI00314;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00008;2025-06-04;CLI00422;C02;Enquête satisfaction;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00009;2025-03-19;CLI00239;C02;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00010;2023-08-25;CLI00172;C02;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00011;2024-02-24;CLI00305;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00012;2023-09-04;CLI00403;C02;Salon;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00013;2022-05-25;CLI00037;C04;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00014;2024-12-24;CLI00185;C01;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00015;2023-09-17;CLI00309;C01;Enquête satisfaction;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00016;2024-07-25;CLI00004;C03;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00017;2024-03-12;CLI00308;C03;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00018;2025-03-09;CLI00380;C02;Salon;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00019;2023-12-15;CLI00293;C02;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00020;2024-02-24;CLI00419;C01;Email;3;Rien de particulier à signaler, intervention standard. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00021;2025-02-20;CLI00321;C04;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00022;2024-10-13;CLI00168;C02;Google;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00023;2024-10-23;CLI00010;C02;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00024;2025-05-16;CLI00262;C01;Enquête satisfaction;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00025;2025-11-03;CLI00029;C04;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00026;2023-09-05;CLI00244;C01;Enquête satisfaction;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00027;2023-02-11;CLI00245;C04;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00028;2023-05-02;CLI00448;C02;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00029;2023-12-14;CLI00247;C03;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00030;2025-10-26;CLI00207;C02;Enquête satisfaction;1;Entretien réalisé comme prévu, la facture correspond au devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00031;2023-09-11;CLI00066;C01;Google;3;Rien de particulier à signaler, intervention standard.
+AV00032;2025-11-01;CLI00115;C01;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00033;2024-05-23;CLI00166;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00034;2023-12-08;CLI00193;C01;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00035;2022-02-26;CLI00421;C02;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00036;2022-01-01;CLI00246;C02;Enquête satisfaction;1;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00037;2022-02-12;CLI00359;C02;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00038;2025-03-14;CLI00341;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00039;2023-06-15;CLI00155;C04;Enquête satisfaction;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00040;2024-02-12;CLI00363;C02;Google;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00041;2023-09-11;CLI00381;C03;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00042;2022-02-07;CLI00445;C04;Enquête satisfaction;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00043;2023-01-30;CLI00261;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00044;2023-03-23;CLI00198;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00045;2025-02-10;CLI00276;C02;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00046;2022-09-04;CLI00218;C02;Salon;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00047;2023-09-16;CLI00413;C01;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00048;2024-04-21;CLI00057;C02;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00049;2022-10-15;CLI00301;C02;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00050;2023-08-01;CLI00281;C02;Email;3;Entretien réalisé comme prévu, la facture correspond au devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00051;2024-01-10;CLI00227;C03;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00052;2025-12-15;CLI00307;C02;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00053;2025-07-11;CLI00062;C02;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00054;2024-11-14;CLI00295;C02;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00055;2022-11-17;CLI00017;C02;Salon;3;Rien de particulier à signaler, intervention standard. Rien de particulier à signaler, intervention standard.
+AV00056;2023-04-20;CLI00152;C01;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00057;2022-11-17;CLI00401;C02;Google;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00058;2022-06-13;CLI00317;C03;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00059;2022-12-06;CLI00437;C01;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Rappelez-moi au 06 12 34 56 78, demandez Jean-Marc.
+AV00060;2024-07-09;CLI00263;C03;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00061;2024-02-29;CLI00192;C01;Salon;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00062;2025-10-07;CLI00278;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00063;2024-08-20;CLI00060;C02;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00064;2023-06-04;CLI00304;C01;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00065;2023-02-17;CLI00134;C04;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00066;2022-03-09;CLI00142;C01;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00067;2024-02-28;CLI00140;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00068;2024-03-28;CLI00250;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00069;2023-11-27;CLI00297;C04;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00070;2025-11-27;CLI00094;C04;Google;0;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00071;2024-01-25;CLI00370;C02;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00072;2022-01-01;CLI00408;C04;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00073;2023-02-17;CLI00070;C04;Email;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00074;2024-06-11;CLI00392;C03;Enquête satisfaction;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00075;2024-02-12;CLI00082;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00076;2024-02-19;CLI00069;C03;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00077;2024-12-23;CLI00084;C03;Email;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00078;2022-03-02;CLI00313;C03;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00079;2022-03-14;CLI00368;C04;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00080;2022-10-08;CLI00437;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00081;2023-03-16;CLI00008;C03;Email;3;Entretien réalisé comme prévu, la facture correspond au devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00082;2022-07-07;CLI00339;C04;Salon;2;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00083;2023-12-26;CLI00061;C04;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00084;2023-04-08;CLI00014;C02;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00085;2024-07-28;CLI00111;C01;Salon;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00086;2024-10-30;CLI00236;C03;Email;3;Entretien réalisé comme prévu, la facture correspond au devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00087;2022-10-23;CLI00070;C04;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00088;2023-03-26;CLI00079;C04;Google;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00089;2022-05-24;CLI00003;C03;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00090;2023-03-03;CLI00168;C02;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00091;2025-02-16;CLI00149;C02;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00092;2022-04-02;CLI00366;C03;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00093;2025-06-29;CLI00201;C03;Salon;1;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00094;2022-06-17;CLI00095;C01;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00095;2024-11-24;CLI00296;C01;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00096;2023-04-28;CLI00123;C02;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00097;2024-06-17;CLI00127;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00098;2025-02-08;CLI00230;C03;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00099;2025-01-21;CLI00393;C01;Google;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00100;2024-06-02;CLI00206;C02;Google;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00101;2023-12-07;CLI00351;C01;Email;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00102;2022-07-01;CLI00442;C01;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00103;2024-03-23;CLI00080;C01;Salon;4/5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00104;2023-02-02;CLI00247;C03;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00105;2024-09-14;CLI00142;C01;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00106;2024-07-01;CLI00258;C01;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00107;2022-10-30;CLI00034;C01;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00108;2023-03-21;CLI00301;C02;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00109;2025-07-31;CLI00265;C04;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00110;2024-05-06;CLI00109;C04;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Rien de particulier à signaler, intervention standard.
+AV00111;2022-11-07;CLI00136;C04;Email;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00112;2023-02-24;CLI00145;C03;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00113;2023-01-18;CLI00017;C02;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00114;2025-02-27;CLI00071;C02;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00115;2022-11-12;CLI00094;C04;Salon;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00116;2025-07-03;CLI00266;C04;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00117;2025-01-18;CLI00325;C01;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00118;2023-05-14;CLI00301;C02;Google;2;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00119;2022-04-11;CLI00426;C01;Enquête satisfaction;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00120;2023-06-11;CLI00219;C01;Google;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00121;2024-03-11;CLI00448;C02;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00122;2022-03-21;CLI00240;C02;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00123;2022-05-29;CLI00317;C03;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00124;2025-06-20;CLI00223;C03;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00125;2023-04-27;CLI00125;C04;Google;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00126;2022-03-02;CLI00400;C02;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00127;2025-05-14;CLI00001;C03;Salon;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00128;2025-02-22;CLI00293;C02;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00129;2023-04-08;CLI00355;C02;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Rien de particulier à signaler, intervention standard.
+AV00130;2022-01-03;CLI00410;C04;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00131;2024-10-03;CLI00284;C03;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00132;2025-06-11;CLI00336;C02;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00133;2025-06-01;CLI00364;C01;Email;3;Rien de particulier à signaler, intervention standard. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00134;2025-05-01;CLI00125;C04;Salon;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00135;2024-10-27;CLI00378;C04;Google;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00136;2022-12-27;CLI00360;C02;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00137;2023-05-31;CLI00261;C03;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00138;2024-04-22;CLI00246;C02;Email;3;Rien de particulier à signaler, intervention standard.
+AV00139;2025-01-10;CLI00410;C04;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00140;2023-09-22;CLI00404;C03;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00141;2025-01-31;CLI00442;C01;Google;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00142;2022-11-04;CLI00010;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00143;2024-04-26;CLI00106;C04;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00144;2024-07-15;CLI00004;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00145;2025-04-03;CLI00109;C04;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00146;2024-12-27;CLI00235;C01;Email;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00147;2025-03-30;CLI00010;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00148;2025-08-02;CLI00376;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00149;2023-10-15;CLI00283;C01;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00150;2024-11-04;CLI00329;C02;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00151;2022-01-18;CLI00343;C03;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00152;2022-11-29;CLI00025;C02;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00153;2024-08-13;CLI00179;C03;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00154;2022-06-03;CLI00196;C03;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00155;2025-11-24;CLI00299;C01;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00156;2023-08-07;CLI00294;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00157;2023-09-01;CLI00392;C03;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00158;2025-04-09;CLI00358;C01;Salon;1;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00159;2023-08-09;CLI00332;C04;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00160;2024-12-28;CLI00049;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00161;2023-11-08;CLI00297;C04;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00162;2025-10-16;CLI00145;C03;Email;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00163;2025-03-27;CLI00152;C01;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00164;2025-04-16;CLI00061;C04;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00165;2022-07-31;CLI00072;C01;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00166;2022-12-30;CLI00070;C04;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00167;2024-02-11;CLI00416;C04;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00168;2022-06-17;CLI00282;C03;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00169;2022-06-17;CLI00317;C03;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00170;2022-11-14;CLI00267;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00171;2022-04-19;CLI00159;C01;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00172;2023-12-19;CLI00160;C02;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00173;2024-01-28;CLI00405;C03;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00174;2024-11-14;CLI00119;C04;Salon;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00175;2023-07-28;CLI00292;C01;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00176;2022-01-31;CLI00355;C02;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00177;2025-05-18;CLI00114;C02;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00178;2024-01-27;CLI00358;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00179;2025-10-27;CLI00053;C03;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00180;2022-01-01;CLI00227;C03;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00181;2025-11-09;CLI00425;C04;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00182;2024-02-15;CLI00347;C04;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00183;2023-09-05;CLI00174;C03;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00184;2025-12-06;CLI00060;C02;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00185;2024-01-11;CLI00064;C02;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00186;2023-06-21;CLI00297;C04;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00187;2024-07-22;CLI00127;C01;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00188;2022-11-17;CLI00370;C02;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00189;2025-09-18;CLI00252;C03;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00190;2023-08-09;CLI00029;C04;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00191;2025-08-31;CLI00175;C03;Google;3;Rien de particulier à signaler, intervention standard.
+AV00192;2022-08-16;CLI00048;C03;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00193;2025-04-01;CLI00434;C01;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00194;2024-04-24;CLI00373;C01;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00195;2024-11-18;CLI00123;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00196;2022-10-26;CLI00187;C03;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00197;2025-01-07;CLI00275;C04;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00198;2023-03-05;CLI00102;C04;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00199;2023-08-29;CLI00249;C03;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00200;2024-09-01;CLI00244;C01;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00201;2024-09-25;CLI00280;C01;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00202;2023-06-29;CLI00260;C01;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00203;2025-09-26;CLI00168;C02;Google;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00204;2023-08-10;CLI00226;C03;Salon;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00205;2023-03-04;CLI00206;C02;Enquête satisfaction;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00206;2024-02-28;CLI00086;C03;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00207;2022-09-06;CLI00087;C02;Salon;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00208;2024-05-05;CLI00402;C01;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00209;2023-01-14;CLI00131;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00210;2022-10-21;CLI00329;C02;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00211;2024-11-05;CLI00114;C02;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00212;2022-03-27;CLI00103;C01;Enquête satisfaction;1;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00213;2022-07-01;CLI00213;C02;Google;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00214;2023-05-06;CLI00209;C03;Email;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00215;2022-12-24;CLI00445;C04;Email;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00216;2024-01-07;CLI00323;C01;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00217;2024-06-16;CLI00300;C02;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00218;2024-06-05;CLI00425;C04;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00219;2025-07-13;CLI00047;C03;Salon;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00220;2025-01-11;CLI00429;C01;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00221;2023-05-06;CLI00089;C02;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00222;2022-03-29;CLI00006;C01;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00223;2025-10-25;CLI00433;C04;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00224;2023-02-10;CLI00040;C03;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00225;2023-02-06;CLI00306;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00226;2022-07-12;CLI00143;C02;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00227;2023-11-28;CLI00068;C03;Google;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00228;2023-12-18;CLI00081;C02;Google;3;Entretien réalisé comme prévu, la facture correspond au devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00229;2024-10-12;CLI00105;C01;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00230;2022-02-25;CLI00292;C01;Email;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Rien de particulier à signaler, intervention standard.
+AV00231;2023-06-10;CLI00345;C03;Email;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00232;2023-01-07;CLI00340;C01;Email;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00233;2023-11-23;CLI00244;C01;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00234;2022-03-09;CLI00094;C04;Email;3;Rien de particulier à signaler, intervention standard.
+AV00235;2025-09-15;CLI00165;C04;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00236;2024-11-22;CLI00089;C02;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00237;2023-06-02;CLI00021;C04;Google;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00238;2025-04-23;CLI00373;C01;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00239;2023-07-23;CLI00082;C01;Email;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00240;2023-12-18;CLI00019;C03;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00241;2022-04-17;CLI00176;C03;Google;3;Rien de particulier à signaler, intervention standard.
+AV00242;2022-04-09;CLI00292;C01;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00243;2022-11-02;CLI00221;C04;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00244;2025-06-25;CLI00062;C02;Google;3;Entretien réalisé comme prévu, la facture correspond au devis. Rien de particulier à signaler, intervention standard.
+AV00245;2022-09-12;CLI00285;C01;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00246;2023-12-31;CLI00223;C03;Google;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00247;2024-05-07;CLI00202;C01;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00248;2025-03-26;CLI00018;C04;Google;3;Rien de particulier à signaler, intervention standard. Rien de particulier à signaler, intervention standard.
+AV00249;2023-04-12;CLI00216;C03;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00250;2022-03-08;CLI00203;C03;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00251;2022-08-24;CLI00357;C02;Google;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00252;2025-07-19;CLI00248;C02;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00253;2022-01-05;CLI00392;C03;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00254;2023-06-03;CLI00150;C02;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00255;2022-07-13;CLI00287;C02;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00256;2023-10-08;CLI00307;C02;Enquête satisfaction;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00257;2025-03-15;CLI00413;C01;Google;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00258;2025-02-11;CLI00081;C02;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00259;2024-03-29;CLI00163;C02;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00260;2025-03-03;CLI00250;C01;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00261;2025-07-28;CLI00058;C01;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00262;2023-10-14;CLI00149;C02;Enquête satisfaction;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00263;2023-06-18;CLI00372;C03;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Rien de particulier à signaler, intervention standard.
+AV00264;2024-06-21;CLI00322;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00265;2022-09-27;CLI00375;C02;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00266;2025-06-05;CLI00051;C02;Google;3;Rien de particulier à signaler, intervention standard.
+AV00267;2023-09-08;CLI00234;C03;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00268;2022-07-19;CLI00004;C03;Enquête satisfaction;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00269;2022-12-20;CLI00249;C03;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00270;2025-07-23;CLI00131;C01;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00271;2022-09-15;CLI00194;C03;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00272;2022-12-09;CLI00079;C04;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00273;2022-09-17;CLI00325;C01;Salon;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00274;2024-10-08;CLI00159;C01;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00275;2025-03-03;CLI00197;C01;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00276;2025-06-23;CLI00023;C03;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00277;2024-12-08;CLI00257;C02;Google;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00278;2024-06-15;CLI00351;C01;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00279;2023-01-24;CLI00070;C04;Email;1;Rien de particulier à signaler, intervention standard.
+AV00280;2025-06-30;CLI00420;C03;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00281;2023-05-07;CLI00246;C02;Google;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00282;2024-05-18;CLI00443;C01;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00283;2023-09-05;CLI00298;C01;Google;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00284;2022-04-22;CLI00025;C02;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00285;2025-11-26;CLI00083;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00286;2023-05-21;CLI00314;C01;Email;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00287;2022-05-18;CLI00428;C01;Email;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00288;2025-09-14;CLI00116;C03;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00289;2023-02-12;CLI00418;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00290;2023-05-04;CLI00237;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00291;2025-10-23;CLI00112;C02;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00292;2025-12-23;CLI00104;C03;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00293;2022-07-28;CLI00237;C02;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00294;2022-07-01;CLI00020;C03;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00295;2023-01-21;CLI00448;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00296;2022-03-03;CLI00171;C01;Google;1;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00297;2023-04-19;CLI00213;C02;Google;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00298;2023-02-03;CLI00218;C02;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00299;2025-11-30;CLI00287;C02;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00300;2024-10-05;CLI00117;C04;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00301;2023-03-13;CLI00050;C01;Email;1;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00302;2023-08-20;CLI00361;C03;Salon;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00303;2022-11-23;CLI00041;C04;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00304;2023-02-20;CLI00446;C01;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00305;2023-11-05;CLI00441;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00306;2023-06-02;CLI00324;C02;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00307;2024-03-22;CLI00420;C03;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00308;2025-12-04;CLI00149;C02;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00309;2022-06-25;CLI00190;C01;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00310;2024-12-09;CLI00405;C03;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00311;2024-09-30;CLI00389;C02;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00312;2024-03-26;CLI00142;C01;Enquête satisfaction;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00313;2023-01-31;CLI00027;C03;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00314;2023-02-09;CLI00166;C01;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00315;2025-07-13;CLI00266;C04;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00316;2025-02-20;CLI00207;C02;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00317;2022-08-03;CLI00195;C02;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00318;2025-08-23;CLI00157;C01;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00319;2023-03-19;CLI00008;C03;Enquête satisfaction;1;Entretien réalisé comme prévu, la facture correspond au devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00320;2025-02-12;CLI00261;C03;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00321;2024-01-16;CLI00144;C01;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00322;2024-05-30;CLI00371;C02;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00323;2022-09-23;CLI00259;C04;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00324;2022-11-22;CLI00137;C04;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00325;2023-05-05;CLI00175;C03;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00326;2025-05-10;CLI00072;C01;Email;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00327;2025-12-29;CLI00388;C03;Google;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00328;2025-05-27;CLI00129;C04;Email;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00329;2024-08-30;CLI00183;C03;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00330;2022-07-09;CLI00242;C02;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00331;2024-09-24;CLI00047;C03;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00332;2024-11-19;CLI00191;C02;Google;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00333;2024-11-28;CLI00411;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00334;2022-02-26;CLI00284;C03;Enquête satisfaction;1;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00335;2023-12-01;CLI00401;C02;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00336;2024-02-26;CLI00155;C04;Salon;5;
+AV00337;2023-10-07;CLI00064;C02;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00338;2022-02-12;CLI00304;C01;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00339;2023-12-11;CLI00404;C03;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00340;2023-12-15;CLI00276;C02;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00341;2025-06-03;CLI00235;C01;Email;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00342;2022-12-14;CLI00318;C03;Email;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00343;2023-06-04;CLI00099;C04;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00344;2022-04-01;CLI00006;C01;Email;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00345;2024-08-13;CLI00318;C03;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00346;2024-05-09;CLI00086;C03;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00347;2024-04-11;CLI00154;C01;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00348;2022-04-10;CLI00273;C04;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00349;2025-11-15;CLI00200;C01;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00350;2022-09-15;CLI00351;C01;Enquête satisfaction;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00351;2023-06-12;CLI00137;C04;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00352;2022-03-31;CLI00044;C02;Email;3;Rien de particulier à signaler, intervention standard.
+AV00353;2023-06-11;CLI00221;C04;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00354;2025-12-18;CLI00290;C04;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00355;2022-05-01;CLI00321;C04;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00356;2023-01-09;CLI00209;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00357;2022-02-06;CLI00081;C02;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00358;2025-04-25;CLI00263;C03;Google;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00359;2025-09-15;CLI00223;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00360;2023-06-27;CLI00061;C04;Email;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00361;2023-07-04;CLI00170;C02;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00362;2025-11-20;CLI00141;C03;Salon;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00363;2025-11-10;CLI00383;C03;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00364;2023-10-24;CLI00026;C03;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00365;2022-02-16;CLI00111;C01;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00366;2022-02-03;CLI00148;C01;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00367;2024-11-16;CLI00071;C02;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00368;2024-11-21;CLI00356;C03;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00369;2022-06-21;CLI00022;C01;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00370;2022-06-27;CLI00225;C02;Salon;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00371;2023-11-12;CLI00136;C04;Google;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00372;2022-11-03;CLI00171;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00373;2023-12-08;CLI00226;C03;Salon;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00374;2025-06-09;CLI00246;C02;Salon;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00375;2022-02-03;CLI00035;C03;Email;3;Rien de particulier à signaler, intervention standard.
+AV00376;2025-10-04;CLI00377;C02;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00377;2022-11-21;CLI00089;C02;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00378;2025-02-19;CLI00274;C01;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00379;2023-03-24;CLI00425;C04;Google;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00380;2023-06-06;CLI00068;C03;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Rien de particulier à signaler, intervention standard.
+AV00381;2024-11-24;CLI00046;C01;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00382;2023-01-24;CLI00281;C02;Salon;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00383;2024-07-15;CLI00058;C01;Salon;3;Great service, the technician came quickly during harvest.
+AV00384;2024-08-20;CLI00100;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00385;2023-10-27;CLI00201;C03;Enquête satisfaction;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00386;2025-10-12;CLI00306;C03;Google;3;Rien de particulier à signaler, intervention standard.
+AV00387;2024-08-25;CLI00287;C02;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00388;2025-10-28;CLI00392;C03;Enquête satisfaction;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00389;2025-09-23;CLI00390;C01;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00390;2023-05-26;CLI00259;C04;Salon;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00391;2022-01-18;CLI00032;C02;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00392;2022-09-26;CLI00380;C02;Google;5;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00393;2023-09-20;CLI00355;C02;Email;1;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00394;2022-05-03;CLI00382;C04;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00395;2024-04-02;CLI00351;C01;Email;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00396;2022-04-17;CLI00177;C03;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00397;2023-10-21;CLI00431;C02;Email;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00398;2025-02-06;CLI00189;C03;Salon;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00399;2024-07-24;CLI00271;C03;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00400;2022-07-10;CLI00342;C01;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00401;2025-11-22;CLI00436;C04;Enquête satisfaction;1;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00402;2024-10-09;CLI00067;C01;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00403;2025-06-28;CLI00273;C04;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00404;2022-11-27;CLI00024;C03;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00405;2022-02-04;CLI00260;C01;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00406;2025-06-15;CLI00332;C04;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00407;2022-09-22;CLI00108;C03;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00408;2023-12-31;CLI00289;C04;Salon;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00409;2022-12-15;CLI00240;C02;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00410;2024-09-09;CLI00419;C01;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00411;2023-01-19;CLI00412;C03;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00412;2024-04-29;CLI00391;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00413;2025-07-05;CLI00381;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00414;2022-01-08;CLI00141;C03;Enquête satisfaction;1;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00415;2025-05-26;CLI00013;C04;Salon;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00416;2022-05-01;CLI00380;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00417;2025-05-15;CLI00379;C01;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00418;2022-04-06;CLI00042;C01;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00419;2023-05-23;CLI00445;C04;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00420;2024-08-25;CLI00424;C01;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00421;2023-09-14;CLI00312;C03;Salon;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00422;2022-03-23;CLI00378;C04;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00423;2022-12-26;CLI00433;C04;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00424;2022-12-17;CLI00160;C02;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00425;2023-05-18;CLI00418;C02;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00426;2023-09-01;CLI00177;C03;Salon;3;Rien de particulier à signaler, intervention standard.
+AV00427;2025-02-08;CLI00163;C02;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00428;2025-05-12;CLI00228;C01;Email;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00429;2022-05-02;CLI00359;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00430;2024-08-19;CLI00402;C01;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00431;2023-02-17;CLI00255;C04;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00432;2023-02-10;CLI00210;C01;Salon;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00433;2022-12-08;CLI00109;C04;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00434;2022-10-12;CLI00241;C02;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00435;2025-05-18;CLI00442;C01;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00436;2024-11-29;CLI00314;C01;Salon;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00437;2022-08-01;CLI00005;C04;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00438;2024-12-20;CLI00234;C03;Email;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00439;2022-06-15;CLI00098;C03;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00440;2024-09-01;CLI00094;C04;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00441;2024-08-13;CLI00300;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00442;2022-11-23;CLI00308;C03;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00443;2025-07-24;CLI00074;C04;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00444;2024-06-27;CLI00280;C01;Enquête satisfaction;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00445;2022-01-18;CLI00251;C03;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00446;2023-07-09;CLI00286;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00447;2023-09-14;CLI00012;C04;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00448;2023-10-13;CLI00271;C03;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00449;2023-06-08;CLI00056;C04;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00450;2023-11-16;CLI00060;C02;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00451;2023-02-12;CLI00056;C04;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00452;2022-03-21;CLI00398;C01;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00453;2022-10-28;CLI00097;C03;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00454;2024-05-04;CLI00394;C01;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00455;2023-12-15;CLI00083;C01;Enquête satisfaction;2;Facture d'atelier bien plus élevée que le devis, sans explication. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00456;2022-08-28;CLI00427;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00457;2025-05-06;CLI00438;C03;Enquête satisfaction;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00458;2022-07-16;CLI00222;C04;Google;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00459;2022-02-18;CLI00126;C01;Salon;3;Rien de particulier à signaler, intervention standard.
+AV00460;2025-04-11;CLI00418;C02;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00461;2025-11-02;CLI00245;C04;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00462;2023-05-06;CLI00111;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00463;2025-11-12;CLI00012;C04;Email;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Rien de particulier à signaler, intervention standard.
+AV00464;2025-09-05;CLI00422;C02;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00465;2025-08-06;CLI00442;C01;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00466;2022-11-04;CLI00166;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00467;2023-07-04;CLI00438;C03;Google;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00468;2022-12-19;CLI00286;C03;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00469;2025-09-16;CLI00210;C01;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00470;2022-03-18;CLI00258;C01;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Rien de particulier à signaler, intervention standard.
+AV00471;2023-02-11;CLI00151;C01;Email;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00472;2025-12-20;CLI00139;C01;Google;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00473;2023-06-26;CLI00025;C02;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00474;2023-05-06;CLI00010;C02;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00475;2022-11-12;CLI00359;C02;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00476;2023-10-07;CLI00402;C01;Enquête satisfaction;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00477;2025-07-11;CLI00102;C04;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00478;2023-04-30;CLI00372;C03;Salon;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00479;2022-07-10;CLI00291;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00480;2024-06-26;CLI00450;C01;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00481;2024-09-18;CLI00246;C02;Email;2;Vendeur pressé, aucune démonstration proposée avant l'achat. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00482;2022-01-24;CLI00279;C01;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00483;2022-03-30;CLI00418;C02;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00484;2025-10-24;CLI00265;C04;Salon;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00485;2023-11-10;CLI00305;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00486;2022-03-14;CLI00305;C01;Enquête satisfaction;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00487;2024-05-15;CLI00338;C01;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00488;2024-03-15;CLI00225;C02;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00489;2024-07-29;CLI00057;C02;Google;1;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00490;2022-07-21;CLI00073;C04;Email;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00491;2022-11-30;CLI00360;C02;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00492;2023-09-05;CLI00181;C01;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00493;2025-12-10;CLI00127;C01;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00494;2024-03-16;CLI00001;C03;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00495;2025-06-12;CLI00148;C01;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00496;2025-03-10;CLI00227;C03;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00497;2022-10-12;CLI00423;C01;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00498;2022-10-15;CLI00058;C01;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00499;2022-02-14;CLI00001;C03;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00500;2025-05-01;CLI00102;C04;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00501;2025-02-14;CLI00238;C04;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00502;2023-06-06;CLI00396;C02;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00503;2023-11-27;CLI00375;C02;Enquête satisfaction;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00504;2025-04-20;CLI00149;C02;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00505;2022-07-13;CLI00052;C03;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00506;2025-12-23;CLI00343;C03;Google;2;Vendeur pressé, aucune démonstration proposée avant l'achat. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00507;2023-10-28;CLI00166;C01;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00508;2022-09-14;CLI00277;C03;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00509;2025-07-30;CLI00256;C03;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00510;2024-03-13;CLI00043;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00511;2024-02-22;CLI00307;C02;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00512;2023-01-18;CLI00110;C04;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00513;2023-02-28;CLI00002;C01;Email;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00514;2025-08-21;CLI00114;C02;Email;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00515;2025-09-07;CLI00326;C04;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00516;2023-05-02;CLI00120;C02;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00517;2025-06-17;CLI00172;C02;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00518;2025-10-12;CLI00317;C03;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00519;2022-04-16;CLI00431;C02;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00520;2022-08-18;CLI00295;C02;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00521;2022-03-06;CLI00038;C03;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00522;2023-11-03;CLI00136;C04;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00523;2025-06-24;CLI00050;C01;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00524;2024-12-08;CLI00414;C02;Enquête satisfaction;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00525;2022-09-18;CLI00004;C03;Google;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00526;2025-03-23;CLI00158;C03;Salon;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00527;2025-10-20;CLI00128;C02;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00528;2023-07-21;CLI00422;C02;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00529;2024-01-03;CLI00010;C02;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00530;2024-08-30;CLI00193;C01;Salon;3;
+AV00531;2023-11-26;CLI00245;C04;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00532;2025-05-23;CLI00107;C02;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00533;2024-01-26;CLI00334;C03;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00534;2023-09-15;CLI00163;C02;Salon;3;Rien de particulier à signaler, intervention standard.
+AV00535;2023-03-07;CLI00278;C03;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00536;2022-09-20;CLI00281;C02;Salon;5;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00537;2022-09-26;CLI00099;C04;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00538;2025-12-02;CLI00375;C02;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00539;2025-03-23;CLI00329;C02;Google;2;Facture d'atelier bien plus élevée que le devis, sans explication. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00540;2023-05-13;CLI00071;C02;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00541;2022-10-20;CLI00173;C04;Salon;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00542;2024-09-18;CLI00423;C01;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00543;2022-08-13;CLI00129;C04;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00544;2024-07-19;CLI00315;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00545;2024-06-25;CLI00399;C01;Email;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00546;2023-08-24;CLI00395;C03;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00547;2023-04-19;CLI00380;C02;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00548;2022-11-19;CLI00338;C01;Google;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00549;2022-09-12;CLI00030;C03;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00550;2023-02-14;CLI00060;C02;Google;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00551;2025-04-12;CLI00171;C01;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00552;2022-09-20;CLI00107;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00553;2024-12-03;CLI00290;C04;Email;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00554;2023-05-09;CLI00302;C01;Email;3;Rien de particulier à signaler, intervention standard.
+AV00555;2024-10-10;CLI00258;C01;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00556;2023-10-04;CLI00066;C01;Google;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00557;2023-03-05;CLI00373;C01;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00558;2023-03-05;CLI00348;C02;Enquête satisfaction;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00559;2022-11-25;CLI00129;C04;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00560;2025-05-10;CLI00278;C03;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00561;2022-03-11;CLI00382;C04;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00562;2024-08-12;CLI00250;C01;Email;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00563;2023-05-05;CLI00150;C02;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00564;2023-02-28;CLI00340;C01;Email;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00565;2024-09-09;CLI00337;C03;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00566;2022-04-10;CLI00269;C01;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00567;2023-04-29;CLI00442;C01;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00568;2022-06-10;CLI00252;C03;Email;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00569;2022-10-09;CLI00203;C03;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00570;2023-06-18;CLI00045;C01;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00571;2022-10-05;CLI00267;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00572;2023-04-21;CLI00171;C01;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00573;2022-04-22;CLI00033;C01;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00574;2023-10-12;CLI00312;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00575;2024-06-04;CLI00427;C02;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00576;2025-02-18;CLI00116;C03;Email;1;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00577;2025-03-10;CLI00124;C04;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Rien de particulier à signaler, intervention standard.
+AV00578;2022-11-15;CLI00136;C04;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00579;2022-04-18;CLI00241;C02;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00580;2022-05-04;CLI00249;C03;Salon;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00581;2022-07-09;CLI00365;C01;Email;1;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00582;2024-06-29;CLI00063;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00583;2023-04-04;CLI00373;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00584;2023-08-29;CLI00257;C02;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00585;2025-03-06;CLI00300;C02;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00586;2025-08-27;CLI00035;C03;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00587;2023-02-09;CLI00294;C01;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00588;2022-03-11;CLI00176;C03;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00589;2025-04-19;CLI00023;C03;Email;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00590;2024-03-05;CLI00385;C02;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00591;2025-10-05;CLI00371;C02;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00592;2023-05-21;CLI00056;C04;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00593;2022-02-20;CLI00058;C01;Email;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00594;2025-10-27;CLI00019;C03;Enquête satisfaction;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00595;2025-09-18;CLI00006;C01;Email;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00596;2023-06-07;CLI00448;C02;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00597;2025-07-30;CLI00379;C01;Enquête satisfaction;2;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00598;2023-11-29;CLI00280;C01;Email;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00599;2023-08-16;CLI00273;C04;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00600;2025-01-12;CLI00388;C03;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00601;2025-06-01;CLI00196;C03;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00602;2025-01-10;CLI00216;C03;Salon;6;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00603;2023-09-18;CLI00152;C01;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00604;2023-07-04;CLI00148;C01;Email;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00605;2023-05-30;CLI00394;C01;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00606;2024-07-04;CLI00207;C02;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00607;2023-02-16;CLI00375;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00608;2024-06-23;CLI00031;C01;Email;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00609;2025-03-29;CLI00175;C03;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00610;2022-07-01;CLI00213;C02;Salon;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00611;2022-01-04;CLI00386;C04;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00612;2025-09-20;CLI00338;C01;Email;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00613;2024-11-10;CLI00217;C02;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00614;2022-03-27;CLI00025;C02;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00615;2023-08-06;CLI00104;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00616;2022-02-08;CLI00195;C02;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00617;2024-09-14;CLI00203;C03;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00618;2025-10-01;CLI00262;C01;Email;3;Entretien réalisé comme prévu, la facture correspond au devis. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00619;2022-11-12;CLI00258;C01;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00620;2025-01-23;CLI00098;C03;Enquête satisfaction;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00621;2024-07-06;CLI00079;C04;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00622;2024-10-14;CLI00256;C03;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00623;2023-04-18;CLI00264;C01;Email;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00624;2024-05-06;CLI00253;C01;Salon;3;Rien de particulier à signaler, intervention standard. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00625;2022-02-01;CLI00263;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00626;2023-02-18;CLI00116;C03;Salon;3;Rien de particulier à signaler, intervention standard. Rien de particulier à signaler, intervention standard.
+AV00627;2023-04-20;CLI00371;C02;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00628;2025-11-04;CLI00233;C01;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00629;2023-05-25;CLI00282;C03;Email;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00630;2022-10-29;CLI00304;C01;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00631;2022-10-01;CLI00300;C02;Email;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00632;2022-02-22;CLI00071;C02;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00633;2022-08-30;CLI00413;C01;Email;3;Rien de particulier à signaler, intervention standard.
+AV00634;2024-09-18;CLI00336;C02;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00635;2024-02-22;CLI00338;C01;Enquête satisfaction;2;Vendeur pressé, aucune démonstration proposée avant l'achat. Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00636;2025-01-09;CLI00374;C01;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00637;2025-01-22;CLI00033;C01;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00638;2022-05-27;CLI00173;C04;Enquête satisfaction;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00639;2024-09-28;CLI00064;C02;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00640;2024-12-01;CLI00071;C02;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00641;2023-12-26;CLI00161;C04;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00642;2024-02-09;CLI00094;C04;Salon;3;Rien de particulier à signaler, intervention standard.
+AV00643;2024-12-23;CLI00263;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00644;2023-02-28;CLI00158;C03;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Rien de particulier à signaler, intervention standard.
+AV00645;2025-04-22;CLI00295;C02;Enquête satisfaction;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00646;2022-06-09;CLI00326;C04;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00647;2025-11-10;CLI00172;C02;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00648;2024-11-21;CLI00277;C03;Email;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00649;2022-05-06;CLI00130;C02;Email;3;Rien de particulier à signaler, intervention standard. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00650;2024-07-09;CLI00315;C03;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00651;2024-12-03;CLI00202;C01;Enquête satisfaction;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00652;2025-09-08;CLI00209;C03;Salon;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00653;2022-05-24;CLI00159;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00654;2025-11-18;CLI00172;C02;Google;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00655;2025-07-03;CLI00160;C02;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00656;2023-03-24;CLI00147;C04;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00657;2024-03-06;CLI00246;C02;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00658;2022-04-12;CLI00351;C01;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00659;2024-03-27;CLI00214;C02;Email;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00660;2025-06-17;CLI00040;C03;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00661;2024-02-26;CLI00405;C03;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00662;2024-11-19;CLI00430;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00663;2024-08-16;CLI00213;C02;Google;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00664;2025-05-29;CLI00228;C01;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00665;2023-03-13;CLI00252;C03;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00666;2024-02-26;CLI00051;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00667;2023-10-21;CLI00070;C04;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00668;2022-12-16;CLI00009;C03;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00669;2025-12-15;CLI00180;C01;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00670;2023-02-05;CLI00270;C01;Email;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00671;2025-02-19;CLI00188;C01;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00672;2024-10-25;CLI00164;C02;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00673;2022-10-25;CLI00375;C02;Enquête satisfaction;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00674;2023-08-21;CLI00111;C01;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00675;2023-01-14;CLI00396;C02;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00676;2022-09-09;CLI00397;C02;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00677;2025-01-07;CLI00428;C01;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00678;2024-03-09;CLI00401;C02;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00679;2023-11-22;CLI00349;C03;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00680;2024-04-13;CLI00306;C03;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00681;2025-05-15;CLI00081;C02;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00682;2024-12-29;CLI00211;C04;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00683;2023-06-30;CLI00151;C01;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00684;2023-05-25;CLI00443;C01;Google;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00685;2025-03-08;CLI00409;C01;Google;1;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00686;2022-10-03;CLI00236;C03;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00687;2022-06-22;CLI00348;C02;Email;1;Vendeur pressé, aucune démonstration proposée avant l'achat. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00688;2023-04-14;CLI00255;C04;Google;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00689;2025-08-30;CLI00438;C03;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00690;2022-01-16;CLI00176;C03;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00691;2025-01-06;CLI00384;C01;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00692;2025-09-27;CLI00234;C03;Email;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00693;2022-10-06;CLI00301;C02;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00694;2023-05-17;CLI00191;C02;Salon;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00695;2024-08-28;CLI00443;C01;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00696;2023-10-18;CLI00045;C01;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00697;2025-09-01;CLI00411;C03;Google;3;
+AV00698;2025-06-15;CLI00158;C03;Email;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00699;2022-04-20;CLI00338;C01;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00700;2025-01-13;CLI00238;C04;Email;3;Rien de particulier à signaler, intervention standard.
+AV00701;2025-05-17;CLI00010;C02;Salon;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00702;2022-12-12;CLI00209;C03;Google;3;Rien de particulier à signaler, intervention standard.
+AV00703;2023-06-14;CLI00222;C04;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00704;2025-12-11;CLI00067;C01;Google;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00705;2024-07-01;CLI00060;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00706;2025-11-15;CLI00240;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00707;2022-05-04;CLI00345;C03;Enquête satisfaction;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00708;2023-11-10;CLI00202;C01;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00709;2022-08-16;CLI00150;C02;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00710;2025-08-13;CLI00054;C01;Email;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00711;2024-12-21;CLI00301;C02;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00712;2025-07-21;CLI00006;C01;Google;1;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00713;2025-12-31;CLI00369;C02;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00714;2024-10-24;CLI00327;C03;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00715;2022-05-29;CLI00280;C01;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00716;2025-04-20;CLI00070;C04;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00717;2023-08-24;CLI00145;C03;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00718;2022-03-28;CLI00429;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis. Rien de particulier à signaler, intervention standard.
+AV00719;2024-06-13;CLI00112;C02;Google;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00720;2022-04-27;CLI00396;C02;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00721;2024-11-21;CLI00251;C03;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00722;2025-07-02;CLI00158;C03;Salon;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00723;2024-07-07;CLI00094;C04;Email;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00724;2022-10-16;CLI00324;C02;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00725;2023-09-17;CLI00356;C03;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00726;2023-02-13;CLI00180;C01;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00727;2022-12-08;CLI00008;C03;Email;3;Entretien réalisé comme prévu, la facture correspond au devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00728;2023-10-08;CLI00248;C02;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00729;2025-04-02;CLI00006;C01;Google;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00730;2023-04-08;CLI00288;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00731;2023-08-25;CLI00157;C01;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00732;2022-06-09;CLI00171;C01;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00733;2025-12-04;CLI00069;C03;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00734;2023-12-18;CLI00304;C01;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00735;2023-03-10;CLI00229;C04;Enquête satisfaction;4;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00736;2025-12-04;CLI00433;C04;Enquête satisfaction;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00737;2023-05-08;CLI00249;C03;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00738;2024-02-04;CLI00093;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00739;2023-02-28;CLI00394;C01;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00740;2023-10-27;CLI00416;C04;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00741;2024-10-05;CLI00249;C03;Email;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00742;2022-08-18;CLI00377;C02;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00743;2022-08-19;CLI00324;C02;Salon;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00744;2023-06-29;CLI00220;C02;Google;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00745;2025-11-12;CLI00091;C01;Salon;2;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00746;2024-07-05;CLI00117;C04;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00747;2023-08-13;CLI00174;C03;Enquête satisfaction;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00748;2022-02-01;CLI00240;C02;Salon;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00749;2022-05-01;CLI00419;C01;Google;1;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00750;2022-08-30;CLI00296;C01;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00751;2025-06-13;CLI00280;C01;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00752;2022-06-20;CLI00373;C01;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00753;2023-12-26;CLI00417;C01;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00754;2024-01-27;CLI00134;C04;Email;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00755;2022-01-25;CLI00260;C01;Enquête satisfaction;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00756;2022-02-04;CLI00171;C01;Salon;1;Rien de particulier à signaler, intervention standard. Rien de particulier à signaler, intervention standard.
+AV00757;2025-01-21;CLI00088;C04;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00758;2024-06-28;CLI00353;C03;Enquête satisfaction;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00759;2024-06-20;CLI00125;C04;Email;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00760;2025-12-05;CLI00395;C03;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00761;2022-02-21;CLI00353;C03;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00762;2023-05-16;CLI00288;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00763;2022-04-17;CLI00320;C04;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00764;2022-03-15;CLI00220;C02;Enquête satisfaction;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00765;2022-11-04;CLI00176;C03;Google;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00766;2024-05-19;CLI00450;C01;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00767;2024-09-17;CLI00276;C02;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00768;2023-11-07;CLI00211;C04;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00769;2023-06-29;CLI00203;C03;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00770;2025-10-11;CLI00339;C04;Enquête satisfaction;1;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00771;2024-08-01;CLI00377;C02;Email;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00772;2022-03-23;CLI00226;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00773;2025-12-19;CLI00212;C01;Enquête satisfaction;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00774;2023-09-25;CLI00031;C01;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00775;2025-11-01;CLI00267;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00776;2024-06-08;CLI00256;C03;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00777;2024-03-03;CLI00304;C01;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00778;2025-02-05;CLI00427;C02;Google;1;Facture d'atelier bien plus élevée que le devis, sans explication.
+AV00779;2024-11-20;CLI00373;C01;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00780;2025-11-10;CLI00140;C01;Salon;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00781;2025-01-06;CLI00024;C03;Email;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00782;2023-07-21;CLI00422;C02;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00783;2024-06-22;CLI00017;C02;Email;3;Rien de particulier à signaler, intervention standard.
+AV00784;2022-08-24;CLI00125;C04;Email;1;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00785;2025-08-13;CLI00176;C03;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Rien de particulier à signaler, intervention standard.
+AV00786;2023-08-17;CLI00355;C02;Salon;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00787;2023-12-21;CLI00217;C02;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00788;2023-07-10;CLI00209;C03;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00789;2023-09-05;CLI00377;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00790;2024-07-15;CLI00424;C01;Salon;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00791;2025-12-28;CLI00412;C03;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00792;2022-01-26;CLI00090;C04;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00793;2025-02-08;CLI00093;C03;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00794;2023-12-28;CLI00346;C01;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00795;2022-01-09;CLI00207;C02;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00796;2024-01-29;CLI00057;C02;Enquête satisfaction;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00797;2024-11-13;CLI00285;C01;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00798;2022-08-27;CLI00160;C02;Salon;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00799;2024-10-21;CLI00288;C01;Salon;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00800;2024-07-22;CLI00076;C04;Email;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00801;2022-08-18;CLI00407;C02;Email;1;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00802;2024-05-22;CLI00281;C02;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00803;2024-06-21;CLI00194;C03;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00804;2023-12-11;CLI00229;C04;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00805;2024-08-11;CLI00227;C03;Enquête satisfaction;3;Accueil cordial, mais il a fallu relancer pour obtenir le devis. Entretien réalisé comme prévu, la facture correspond au devis.
+AV00806;2025-07-02;CLI00321;C04;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00807;2025-02-05;CLI00377;C02;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00808;2025-02-13;CLI00406;C04;Email;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00809;2024-01-13;CLI00401;C02;Google;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00810;2022-07-26;CLI00420;C03;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00811;2025-09-06;CLI00106;C04;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00812;2024-08-12;CLI00296;C01;Salon;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00813;2024-06-02;CLI00005;C04;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00814;2022-03-09;CLI00277;C03;Salon;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00815;2025-10-30;CLI00041;C04;Enquête satisfaction;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00816;2025-06-20;CLI00176;C03;Google;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00817;2022-03-26;CLI00437;C01;Email;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00818;2022-04-26;CLI00119;C04;Email;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00819;2023-06-17;CLI00007;C04;Enquête satisfaction;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00820;2023-01-22;CLI00431;C02;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00821;2024-07-10;CLI00415;C03;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00822;2025-04-11;CLI00313;C03;Google;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00823;2022-03-30;CLI00182;C01;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00824;2023-08-04;CLI00382;C04;Salon;2;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00825;2025-02-28;CLI00398;C01;Enquête satisfaction;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00826;2024-10-20;CLI00199;C01;Salon;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00827;2024-11-03;CLI00233;C01;Google;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00828;2024-01-16;CLI00229;C04;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00829;2024-02-21;CLI00290;C04;Google;4;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00830;2023-10-21;CLI00336;C02;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00831;2022-02-04;CLI00257;C02;Google;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00832;2022-05-06;CLI00450;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00833;2025-09-29;CLI00301;C02;Email;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00834;2025-01-01;CLI00295;C02;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00835;2022-02-04;CLI00096;C03;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00836;2025-04-24;CLI00343;C03;Google;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00837;2022-11-17;CLI00080;C01;Google;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00838;2023-06-01;CLI00089;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00839;2025-07-13;CLI00118;C02;Salon;1;La clim ne fonctionne toujours pas après deux passages à l'atelier. Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne.
+AV00840;2022-05-11;CLI00389;C02;Google;4;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire. Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00841;2025-06-30;CLI00071;C02;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00842;2022-09-02;CLI00045;C01;Email;1;Vendeur pressé, aucune démonstration proposée avant l'achat. La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00843;2022-11-03;CLI00132;C03;Email;2;La clim ne fonctionne toujours pas après deux passages à l'atelier.
+AV00844;2025-03-23;CLI00421;C02;Salon;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00845;2023-11-23;CLI00249;C03;Enquête satisfaction;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00846;2025-05-12;CLI00103;C01;Email;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00847;2024-04-20;CLI00415;C03;Enquête satisfaction;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00848;2022-07-27;CLI00356;C03;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00849;2025-08-21;CLI00403;C02;Email;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00850;2022-07-14;CLI00037;C04;Google;1;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00851;2024-01-27;CLI00259;C04;Salon;5;Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00852;2024-09-03;CLI00412;C03;Enquête satisfaction;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00853;2022-09-17;CLI00160;C02;Google;3;Rien de particulier à signaler, intervention standard. Accueil cordial, mais il a fallu relancer pour obtenir le devis.
+AV00854;2022-01-25;CLI00141;C03;Salon;5;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00855;2024-02-26;CLI00133;C02;Google;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00856;2024-09-05;CLI00414;C02;Enquête satisfaction;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00857;2024-07-05;CLI00140;C01;Google;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00858;2022-08-27;CLI00195;C02;Email;4;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00859;2023-10-18;CLI00214;C02;Email;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00860;2022-04-26;CLI00148;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00861;2023-02-20;CLI00150;C02;Google;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00862;2025-08-14;CLI00016;C01;Google;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00863;2023-07-16;CLI00179;C03;Enquête satisfaction;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00864;2022-09-30;CLI00066;C01;Google;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00865;2023-06-17;CLI00066;C01;Google;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00866;2025-06-04;CLI00249;C03;Enquête satisfaction;2;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00867;2024-03-04;CLI00013;C04;Google;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00868;2023-05-13;CLI00197;C01;Google;4;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00869;2025-01-28;CLI00270;C01;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00870;2023-03-17;CLI00024;C03;Salon;3;Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00871;2022-11-03;CLI00025;C02;Email;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long. Machine livrée avec une semaine de retard, prévenus à l'avance donc ça va.
+AV00872;2022-01-01;CLI00149;C02;Google;1;Le tracteur est revenu de réparation avec la même panne, il a fallu y retourner.
+AV00873;2023-02-27;CLI00048;C03;Salon;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00874;2022-11-29;CLI00290;C04;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00875;2025-01-31;CLI00151;C01;Email;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00876;2022-01-12;CLI00106;C04;Enquête satisfaction;4;Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00877;2024-02-01;CLI00186;C01;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00878;2025-06-24;CLI00354;C03;Google;3;Rien de particulier à signaler, intervention standard.
+AV00879;2025-11-03;CLI00124;C04;Salon;5;Suivi après-vente sérieux, ils nous ont rappelés après le premier entretien.
+AV00880;2023-01-06;CLI00263;C03;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00881;2023-09-02;CLI00102;C04;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00882;2022-06-17;CLI00076;C04;Enquête satisfaction;1;Parts were delayed for two weeks, not happy at all.
+AV00883;2022-09-09;CLI00307;C02;Enquête satisfaction;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00884;2022-06-13;CLI00444;C02;Google;5;Très bon accueil à la concession, le vendeur a pris le temps de comparer plusieurs tracteurs avec moi.
+AV00885;2025-06-20;CLI00340;C01;Google;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00886;2025-03-07;CLI00043;C03;Email;5;Reprise de notre ancien tracteur estimée correctement, négociation honnête. Livraison dans les délais et mise en route impeccable sur l'exploitation, rien à redire.
+AV00887;2023-04-02;CLI00248;C02;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00888;2023-02-28;CLI00183;C03;Salon;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur. Démonstration très utile sur nos parcelles, on a pu essayer la machine en conditions réelles.
+AV00889;2025-01-20;CLI00193;C01;Email;5;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00890;2022-08-01;CLI00018;C04;Enquête satisfaction;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00891;2025-03-03;CLI00071;C02;Salon;5;L'atelier est intervenu en pleine moisson en moins de deux heures, ils nous ont sauvé la récolte.
+AV00892;2024-12-27;CLI00177;C03;Salon;3;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00893;2022-04-09;CLI00129;C04;Email;1;Entretien réalisé comme prévu, la facture correspond au devis.
+AV00894;2024-11-16;CLI00265;C04;Email;2;Vendeur pressé, aucune démonstration proposée avant l'achat.
+AV00895;2025-10-08;CLI00114;C02;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00896;2025-10-02;CLI00153;C03;Google;4;Reprise de notre ancien tracteur estimée correctement, négociation honnête.
+AV00897;2024-08-20;CLI00131;C01;Email;5;Technicien compétent et pédagogue, il a expliqué le réglage de la console au chauffeur.
+AV00898;2025-02-13;CLI00207;C02;Google;4;Pièces disponibles tout de suite au comptoir, conseils précis du magasinier.
+AV00899;2025-07-23;CLI00189;C03;Enquête satisfaction;3;Rien de particulier à signaler, intervention standard.
+AV00900;2025-12-29;CLI00260;C01;Google;3;Prestation correcte, sans plus. Le délai de commande des pièces reste un peu long.
+AV00764;2022-03-15;CLI00220;C02;Enquête satisfaction;2;Personne ne répond au téléphone le samedi pendant les foins, on est seuls en cas de panne. Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.
+AV00690;2022-01-16;CLI00176;C03;Enquête satisfaction;1;Trois semaines pour recevoir une pompe hydraulique en pleine saison, c'est inacceptable.

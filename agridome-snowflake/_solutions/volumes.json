@@ -1,0 +1,14 @@
+{
+  "clients": 450,
+  "employes": 51,
+  "modeles": 62,
+  "pieces": 240,
+  "ventes_machines": 1680,
+  "parc": 2250,
+  "lignes_pieces": 62045,
+  "ordres": 9261,
+  "telemetrie": 173889,
+  "machines_connectees": 150,
+  "avis": 902,
+  "erreurs": 135
+}

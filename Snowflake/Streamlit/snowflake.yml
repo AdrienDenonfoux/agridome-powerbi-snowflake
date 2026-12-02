@@ -1,0 +1,31 @@
+definition_version: 2
+entities:
+  streamlit_app:
+    type: streamlit
+    meta:
+      use_mixins:
+        - streamlit_shared
+    identifier:
+      name: AGRIDOME_DIRECTION
+      database: AGRIDOME_MART
+      schema: APPLICATIONS
+mixins:
+  streamlit_shared:
+    artifacts:
+      - pyproject.toml
+      - streamlit_app.py
+      - .streamlit/config.toml
+    title: AGRIDOME_DIRECTION
+    query_warehouse: WH_LOAD
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    meta:
+      role: AGRIDOME_APP_DIRECTION_OWNER
+    artifact_repositories: []
+    grants:
+      - privilege: USAGE
+        role: AGRIDOME_APP_DIRECTION_OWNER
+        with_grant_option: true
+      - privilege: USAGE
+        role: AGRIDOME_DIRECTION
+        with_grant_option: false
+    main_file: streamlit_app.py

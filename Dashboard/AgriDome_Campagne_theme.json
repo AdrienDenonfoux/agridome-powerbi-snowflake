@@ -1,0 +1,96 @@
+{
+  "name": "AgriDome Campagne",
+  "dataColors": [
+    "#2F5D3A",
+    "#D9A441",
+    "#6B9B3A",
+    "#7A4E2D",
+    "#4C8FB5",
+    "#A9B97A",
+    "#B5452E",
+    "#8A8F7A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2E3A30",
+  "tableAccent": "#2F5D3A",
+  "good": "#4E8F3A",
+  "neutral": "#D9A441",
+  "bad": "#B5452E",
+  "maximum": "#2F5D3A",
+  "center": "#F6F1E4",
+  "minimum": "#D9A441",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#2F5D3A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2E3A30"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#2E3A30"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#2F5D3A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#D8D2BE"
+              }
+            },
+            "radius": 6
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#2F5D3A"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F6F1E4"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

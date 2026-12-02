@@ -1,0 +1,5 @@
+concession_id;nom;commune;code_postal;departement;latitude;longitude;date_ouverture;siege
+C01;AgriDôme Riom;Riom;63200;63;45.89;3.11;1998-03-02;OUI
+C02;AgriDôme Issoire;Issoire;63500;63;45.54;3.25;2004-09-01;NON
+C03;AgriDôme Vichy;Vichy;03200;03;46.13;3.43;2011-01-17;NON
+C04;AgriDôme Aurillac;Aurillac;15000;15;44.93;2.44;2016-05-02;NON

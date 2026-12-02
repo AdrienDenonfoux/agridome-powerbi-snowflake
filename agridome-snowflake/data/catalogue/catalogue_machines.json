@@ -1,0 +1,2073 @@
+[
+  {
+    "modele_id": "JD-5075E",
+    "marque": "John Deere",
+    "modele": "5075E",
+    "gamme": "5E",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur compact",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 56000,
+    "connecte": false,
+    "specs": {
+      "puissance_ch": 75,
+      "transmission": "PowrReverser",
+      "poids_kg": 3405,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-5100M",
+    "marque": "John Deere",
+    "modele": "5100M",
+    "gamme": "5M",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 86000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 100,
+      "transmission": "PowrQuad Plus",
+      "poids_kg": 4330,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-6R150",
+    "marque": "John Deere",
+    "modele": "6R 150",
+    "gamme": "6R",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": "168 000 €",
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 150,
+      "transmission": "AutoPowr",
+      "poids_kg": 6167,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-6R185",
+    "marque": "John Deere",
+    "modele": "6R 185",
+    "gamme": "6R",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 198000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 185,
+      "transmission": "AutoPowr",
+      "poids_kg": 8425,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-6R250",
+    "marque": "John Deere",
+    "modele": "6R 250",
+    "gamme": "6R",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 272000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 250,
+      "transmission": "AutoPowr",
+      "poids_kg": 10607,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-7R330",
+    "marque": "John Deere",
+    "modele": "7R 330",
+    "gamme": "7R",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 365000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 330,
+      "transmission": "e23",
+      "poids_kg": 13251,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-8R410",
+    "marque": "John Deere",
+    "modele": "8R 410",
+    "gamme": "8R",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 475000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 410,
+      "transmission": "AutoPowr",
+      "poids_kg": 16034,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-211V",
+    "marque": "Fendt",
+    "modele": "211 Vario",
+    "gamme": "200 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur compact",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 118000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 110,
+      "transmission": "Vario",
+      "poids_kg": 4188,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-314V",
+    "marque": "Fendt",
+    "modele": "314 Vario",
+    "gamme": "300 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 152000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 142,
+      "transmission": "Vario",
+      "poids_kg": 5807,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-516V",
+    "marque": "Fendt",
+    "modele": "516 Vario",
+    "gamme": "500 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 192000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 165,
+      "transmission": "Vario",
+      "poids_kg": 7502,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-724V",
+    "marque": "Fendt",
+    "modele": "724 Vario",
+    "gamme": "700 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 248000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": "237ch",
+      "transmission": "Vario",
+      "poids_kg": 10673,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-942V",
+    "marque": "Fendt",
+    "modele": "942 Vario",
+    "gamme": "900 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 425000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 415,
+      "transmission": "VarioDrive",
+      "poids_kg": 17580,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "FE-1050V",
+    "marque": "Fendt",
+    "modele": "1050 Vario",
+    "gamme": "1000 Vario",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 525000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 517,
+      "transmission": "VarioDrive",
+      "poids_kg": 22610,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-ELIOS210",
+    "marque": "Claas",
+    "modele": "Elios 210",
+    "gamme": "Elios",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur compact",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 62000,
+    "connecte": false,
+    "specs": {
+      "puissance_ch": 75,
+      "transmission": "Mécanique",
+      "poids_kg": 2978,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-ARION660",
+    "marque": "Claas",
+    "modele": "Arion 660 CMATIC",
+    "gamme": "Arion 600",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 176000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 185,
+      "transmission": "CMATIC",
+      "poids_kg": 7836,
+      "norme_moteur": "Stage V"
+    },
+    "options": {
+      "code": "GPS-RTK",
+      "libelle": "Guidage GPS RTK",
+      "prix_ht": 9800
+    },
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-ARION550",
+    "marque": "Claas",
+    "modele": "Arion 550 CMATIC",
+    "gamme": "Arion 500",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 158000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 165,
+      "transmission": "CMATIC",
+      "poids_kg": 6819,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-AXION870",
+    "marque": "Claas",
+    "modele": "Axion 870 CMATIC",
+    "gamme": "Axion 800",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 302000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 295,
+      "transmission": "CMATIC",
+      "poids_kg": 11546,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": -9800
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-AXION960",
+    "marque": "Claas",
+    "modele": "Axion 960 CMATIC",
+    "gamme": "Axion 900",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 405000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 445,
+      "transmission": "CMATIC",
+      "poids_kg": 21174,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "NH-T5120",
+    "marque": "New Holland",
+    "modele": "T5.120 Dynamic Command",
+    "gamme": "T5",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 96000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 117,
+      "transmission": "Dynamic Command",
+      "poids_kg": 4745,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "NH-T6180",
+    "marque": "New Holland",
+    "modele": "T6.180 Dynamic Command",
+    "gamme": "T6",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 156000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 175,
+      "transmission": "Dynamic Command",
+      "poids_kg": 6781,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "NH-T7270",
+    "marque": "New Holland",
+    "modele": "T7.270 Auto Command",
+    "gamme": "T7",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 232000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 270,
+      "transmission": "Auto Command",
+      "poids_kg": 12099,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "MF-5S125",
+    "marque": "Massey Ferguson",
+    "modele": "5S.125",
+    "gamme": "5S",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 106000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 125,
+      "transmission": "Dyna-6",
+      "poids_kg": 5336,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "MF-6S180",
+    "marque": "Massey Ferguson",
+    "modele": "6S.180",
+    "gamme": "6S",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 162000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 180,
+      "transmission": "Dyna-VT",
+      "poids_kg": 7753,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "MF-8S265",
+    "marque": "Massey Ferguson",
+    "modele": "8S.265",
+    "gamme": "8S",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 252000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 265,
+      "transmission": "Dyna-VT",
+      "poids_kg": 11047,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CI-FARMALL75C",
+    "marque": "Case IH",
+    "modele": "Farmall 75C",
+    "gamme": "Farmall C",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur compact",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 52000,
+    "connecte": false,
+    "specs": {
+      "puissance_ch": 75,
+      "transmission": "Mécanique",
+      "poids_kg": 3295,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CI-MAXXUM145",
+    "marque": "Case IH",
+    "modele": "Maxxum 145 ActiveDrive 8",
+    "gamme": "Maxxum",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 142000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 145,
+      "transmission": "ActiveDrive 8",
+      "poids_kg": 6828,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CI-PUMA185",
+    "marque": "Case IH",
+    "modele": "Puma 185 CVXDrive",
+    "gamme": "Puma",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 192000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 185,
+      "transmission": "CVXDrive",
+      "poids_kg": 7957,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CI-OPTUM300",
+    "marque": "Case IH",
+    "modele": "Optum 300 CVXDrive",
+    "gamme": "Optum",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur forte puissance",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 305000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 300,
+      "transmission": "CVXDrive",
+      "poids_kg": 13832,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KU-M5111",
+    "marque": "Kubota",
+    "modele": "M5-111",
+    "gamme": "M5",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 82000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 113,
+      "transmission": "Power Shuttle",
+      "poids_kg": 4338,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KU-M6142",
+    "marque": null,
+    "modele": "M6-142",
+    "gamme": "M6",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur polyvalent",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 116000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 143,
+      "transmission": "Intelli-Shift",
+      "poids_kg": 5954,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KU-M7173",
+    "marque": "Kubota",
+    "modele": "M7-173 KVT",
+    "gamme": "M7",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 152000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 175,
+      "transmission": "KVT",
+      "poids_kg": 6741,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "DF-6215TTV",
+    "marque": "Deutz-Fahr",
+    "modele": "6215 TTV",
+    "gamme": "6 Series",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 194000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 226,
+      "transmission": "TTV",
+      "poids_kg": 10121,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "VA-T235D",
+    "marque": "Valtra",
+    "modele": "T235 Direct",
+    "gamme": "T Series",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 236000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 250,
+      "transmission": "Direct",
+      "poids_kg": 11683,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-LEX6800",
+    "marque": "Claas",
+    "modele": "Lexion 6800",
+    "gamme": "Lexion 6000",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse hybride",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 525000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 435,
+      "transmission": "Hydrostatique",
+      "poids_kg": 14572,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 10.5,
+      "tremie_l": 14000
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-LEX8700",
+    "marque": "Claas",
+    "modele": "Lexion 8700",
+    "gamme": "Lexion 8000",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse hybride",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 785000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 653,
+      "transmission": "Hydrostatique",
+      "poids_kg": 19759,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 10.5,
+      "tremie_l": 12500
+    },
+    "options": [
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-TRION660",
+    "marque": "Claas",
+    "modele": "Trion 660",
+    "gamme": "Trion",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse hybride",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 455000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 435,
+      "transmission": "Hydrostatique",
+      "poids_kg": 13124,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 10.5,
+      "tremie_l": 13500
+    },
+    "options": [
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JD-S790",
+    "marque": "John Deere",
+    "modele": "S790",
+    "gamme": "S",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse rotative",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 655000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 543,
+      "transmission": "ProDrive",
+      "poids_kg": 15829,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 9.0,
+      "tremie_l": 12500
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "NH-CX790",
+    "marque": "New Holland",
+    "modele": "CX7.90",
+    "gamme": "CX7",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse conventionnelle",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 385000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 408,
+      "transmission": "Hydrostatique",
+      "poids_kg": 13353,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 7.5,
+      "tremie_l": 13500
+    },
+    "options": [
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CI-AF8250",
+    "marque": "Case IH",
+    "modele": "Axial-Flow 8250",
+    "gamme": "Axial-Flow 250",
+    "categorie": "Moissonneuse-batteuse",
+    "sous_categorie": "Moissonneuse rotative",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 650000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 551,
+      "transmission": "Hydrostatique",
+      "poids_kg": 16025,
+      "norme_moteur": "Stage V",
+      "largeur_coupe_m": 9.0,
+      "tremie_l": 14000
+    },
+    "options": [
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-JAG960",
+    "marque": "Claas",
+    "modele": "Jaguar 960",
+    "gamme": "Jaguar 900",
+    "categorie": "Ensileuse",
+    "sous_categorie": "Ensileuse automotrice",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 545000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 653,
+      "transmission": "Hydrostatique",
+      "poids_kg": 20933,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "MA-MLT737",
+    "marque": "Manitou",
+    "modele": "MLT 737-130 PS+",
+    "gamme": "MLT",
+    "categorie": "Chargeur télescopique",
+    "sous_categorie": "Télescopique agricole",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 108000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 136,
+      "transmission": "M-Vario Plus",
+      "poids_kg": 4421,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "MA-MLT635",
+    "marque": "Manitou",
+    "modele": "MLT 635-130 PS+",
+    "gamme": "MLT",
+    "categorie": "Chargeur télescopique",
+    "sous_categorie": "Télescopique agricole",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 99000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 136,
+      "transmission": "M-Vario Plus",
+      "poids_kg": 4545,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "ME-TF3810",
+    "marque": "Merlo",
+    "modele": "TF38.10",
+    "gamme": "TurboFarmer",
+    "categorie": "Chargeur télescopique",
+    "sous_categorie": "Télescopique agricole",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 97000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 136,
+      "transmission": "EPD",
+      "poids_kg": 4611,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "CAB-SUSP",
+        "libelle": "Cabine suspendue",
+        "prix_ht": 3900
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      },
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-SCORP741",
+    "marque": "Claas",
+    "modele": "Scorpion 741",
+    "gamme": "Scorpion",
+    "categorie": "Chargeur télescopique",
+    "sous_categorie": "Télescopique agricole",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 112000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 156,
+      "transmission": "Varipower",
+      "poids_kg": 5272,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JCB-54270",
+    "marque": "JCB",
+    "modele": "542-70 Agri Xtra",
+    "gamme": "Loadall",
+    "categorie": "Chargeur télescopique",
+    "sous_categorie": "Télescopique agricole",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 118000,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 145,
+      "transmission": "DualTech VT",
+      "poids_kg": 4105,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "CHARG",
+        "libelle": "Chargeur frontal",
+        "prix_ht": 12500
+      },
+      {
+        "code": "ECLAIR-LED",
+        "libelle": "Pack éclairage LED",
+        "prix_ht": 1800
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KH-AXIS402",
+    "marque": "Kuhn",
+    "modele": "Axis 40.2",
+    "gamme": "Axis",
+    "categorie": "Outil",
+    "sous_categorie": "Épandeur d'engrais",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 19500,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 4.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KH-VB3190",
+    "marque": "Kuhn",
+    "modele": "VB 3190",
+    "gamme": "VB",
+    "categorie": "Outil",
+    "sous_categorie": "Presse à balles rondes",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 46000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 3.2
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KH-GMD3125F",
+    "marque": "Kuhn",
+    "modele": "GMD 3125 F",
+    "gamme": "GMD",
+    "categorie": "Outil",
+    "sous_categorie": "Faucheuse frontale",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 16500,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 8.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KH-ESPRO6000R",
+    "marque": "Kuhn",
+    "modele": "Espro 6000 R",
+    "gamme": "Espro",
+    "categorie": "Outil",
+    "sous_categorie": "Semoir rapide",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 118000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 6.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "LE-JUWEL8",
+    "marque": "Lemken",
+    "modele": "Juwel 8",
+    "gamme": "Juwel",
+    "categorie": "Outil",
+    "sous_categorie": "Charrue réversible",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 36000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 3.2
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "LE-RUBIN10",
+    "marque": "Lemken",
+    "modele": "Rubin 10",
+    "gamme": "Rubin",
+    "categorie": "Outil",
+    "sous_categorie": "Déchaumeur à disques",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 46000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 4.0
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "AM-ZATS4200",
+    "marque": "Amazone",
+    "modele": "ZA-TS 4200",
+    "gamme": "ZA-TS",
+    "categorie": "Outil",
+    "sous_categorie": "Épandeur d'engrais",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 31000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 6.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "AM-UX5201",
+    "marque": "Amazone",
+    "modele": "UX 5201 Super",
+    "gamme": "UX",
+    "categorie": "Outil",
+    "sous_categorie": "Pulvérisateur traîné",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 96000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 8.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "HO-PRONTO6DC",
+    "marque": "Horsch",
+    "modele": "Pronto 6 DC",
+    "gamme": "Pronto",
+    "categorie": "Outil",
+    "sous_categorie": "Semoir combiné",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 112000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 6.0
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "HO-JOKER6RT",
+    "marque": "Horsch",
+    "modele": "Joker 6 RT",
+    "gamme": "Joker",
+    "categorie": "Outil",
+    "sous_categorie": "Déchaumeur à disques",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 56000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 4.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KR-BP1290",
+    "marque": "Krone",
+    "modele": "BiG Pack 1290 HDP",
+    "gamme": "BiG Pack",
+    "categorie": "Outil",
+    "sous_categorie": "Presse à balles cubiques",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 165000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 4.0
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KR-EC320F",
+    "marque": "Krone",
+    "modele": "EasyCut F 320",
+    "gamme": "EasyCut",
+    "categorie": "Outil",
+    "sous_categorie": "Faucheuse frontale",
+    "distribution": "OCCASION_UNIQUEMENT",
+    "prix_catalogue_ht": 18500,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 24.0
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "PO-NOVACAT302",
+    "marque": "Pöttinger",
+    "modele": "NovaCat 302",
+    "gamme": "NovaCat",
+    "categorie": "Outil",
+    "sous_categorie": "Faucheuse arrière",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 15500,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 4.0
+    },
+    "options": [],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-ROLL455",
+    "marque": "Claas",
+    "modele": "Rollant 455 Uniwrap",
+    "gamme": "Rollant",
+    "categorie": "Outil",
+    "sous_categorie": "Presse enrubanneuse",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 76000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 3.2
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "CL-LINER2900",
+    "marque": "Claas",
+    "modele": "Liner 2900",
+    "gamme": "Liner",
+    "categorie": "Outil",
+    "sous_categorie": "Andaineur",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 41000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 24.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "JO-MODULO2",
+    "marque": "Joskin",
+    "modele": "Modulo2 10000 ME",
+    "gamme": "Modulo2",
+    "categorie": "Outil",
+    "sous_categorie": "Tonne à lisier",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 46000,
+    "connecte": false,
+    "specs": {
+      "largeur_travail_m": 24.0
+    },
+    "options": [
+      {
+        "code": "ISOBUS",
+        "libelle": "Préparation ISOBUS",
+        "prix_ht": 2100
+      }
+    ],
+    "date_maj": "2025-01-15"
+  },
+  {
+    "modele_id": "KU-M7173",
+    "marque": "Kubota",
+    "modele": "M7-173 KVT",
+    "gamme": "M7",
+    "categorie": "Tracteur",
+    "sous_categorie": "Tracteur standard",
+    "distribution": "CONTRAT",
+    "prix_catalogue_ht": 149500,
+    "connecte": true,
+    "specs": {
+      "puissance_ch": 175,
+      "transmission": "KVT",
+      "poids_kg": 6741,
+      "norme_moteur": "Stage V"
+    },
+    "options": [
+      {
+        "code": "REL-AV",
+        "libelle": "Relevage avant",
+        "prix_ht": 5200
+      },
+      {
+        "code": "PDF-AV",
+        "libelle": "Prise de force avant",
+        "prix_ht": 4300
+      },
+      {
+        "code": "GPS-RTK",
+        "libelle": "Guidage GPS RTK",
+        "prix_ht": 9800
+      },
+      {
+        "code": "PNEU-MICH",
+        "libelle": "Monte pneumatique Michelin AxioBib 2",
+        "prix_ht": 7600
+      }
+    ],
+    "date_maj": "2024-06-01"
+  }
+]

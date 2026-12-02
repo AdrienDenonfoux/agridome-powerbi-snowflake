@@ -1,0 +1,52 @@
+employe_id;nom;prenom;poste;concession_id;email;telephone;date_embauche;salaire_brut_annuel;iban
+EMP001;Marie;Lucie;Directeur de site;C01;lucie.marie@agridome-exemple.fr;06 91 24 13 45;2005-06-23;56000;FR76 3218 1960 0133 8908 3863 794
+EMP002;Moulin;Robert;Commercial;C01;robert.moulin@agridome-exemple.fr;06 10 30 99 64;2009-03-29;39500;FR76 4235 1161 5594 0781 6184 959
+EMP003;Henry;Nathalie;Commercial;C01;nathalie.henry@agridome-exemple.fr;06 34 18 15 94;2017-11-08;37700;FR76 4131 6475 2553 4192 8327 648
+EMP004;Fernandez;Émilie;Commercial;C01;emilie.fernandez@agridome-exemple.fr;06 38 97 51 17;20/03/2016;37700;FR76 0564 1395 3767 2423 8849 696
+EMP005;Martinez;Arthur;Commercial;C01;arthur.martinez@agridome-exemple.fr;06 56 38 27 75;2006-10-13;42000;FR76 1012 2691 6697 8480 1845 146
+EMP006;Bodin;Nicolas;Magasinier;C01;nicolas.bodin@agridome-exemple.fr;06 30 68 10 43;2016-06-08;29100;FR76 2814 8932 5288 0957 0154 303
+EMP007;Philippe;Gabrielle;Magasinier;C01;gabrielle.philippe@agridome-exemple.fr;06 82 20 20 72;2018-08-08;25500;FR76 8227 8248 9638 3465 7871 331
+EMP008;Morvan;Martine;Chef d'atelier;C01;martine.morvan@agridome-exemple.fr;06 53 12 85 80;2012-12-20;39800;FR76 9301 0310 5183 4738 2997 376
+EMP009;Pruvost;Caroline;Technicien;C01;caroline.pruvost@agridome-exemple.fr;06 34 22 22 94;2010-04-15;34000;FR76 5667 0106 5133 3872 6247 317
+EMP010;Thierry;Aimé;Technicien;C01;aime.thierry@agridome-exemple.fr;06 80 22 16 93;2020-04-22;35800;FR76 0132 6773 6026 0647 4687 234
+EMP011;Briand;Marthe;Technicien;C01;marthe.briand@agridome-exemple.fr;06 37 17 84 79;2011-06-19;;FR76 5009 7882 0812 1913 6193 990
+EMP012;Fabre;Honoré;Technicien;C01;honore.fabre@agridome-exemple.fr;06 89 20 63 94;2023-03-09;35500;FR76 5435 3462 4751 0799 1183 842
+EMP013;Henry;Yves;Technicien;C01;yves.henry@agridome-exemple.fr;06 54 18 41 57;2006-10-06;31600;FR76 2784 9808 4124 1182 4493 534
+EMP014;Pelletier;Étienne;Technicien;C01;etienne.pelletier@agridome-exemple.fr;06 74 72 42 16;2021-02-05;28500;FR76 6400 5242 7868 0112 8059 826
+EMP015;Aubry;Josette;Directeur général;C01;josette.aubry@agridome-exemple.fr;06 26 15 49 56;2020-05-01;85600;FR76 5331 5869 2322 6025 6342 160
+EMP016;Jacques;Nathalie;Responsable administratif et financier;C01;nathalie.jacques@agridome-exemple.fr;06 70 38 35 68;2015-03-10;60700;FR76 4330 3654 1458 6850 1429 401
+EMP017;Chevalier;Alexandria;Comptable;C01;alexandria.chevalier@agridome-exemple.fr;06 86 65 54 50;2015-06-28;33500;FR76 9816 9340 6088 3561 5951 484
+EMP018;Techer;Véronique;Comptable;C01;veronique.techer@agridome-exemple.fr;06 95 62 51 61;2016-10-01;35700;FR76 4823 6629 9468 0443 6995 777
+EMP019;Verdier;Agnès;Data engineer;C01;agnes.verdier@agridome-exemple.fr;06 96 37 75 70;2008-08-27;48500;FR76 2148 9513 4332 0037 9176 936
+EMP020;Lambert;Daniel;Directeur de site;C02;daniel.lambert@agridome-exemple.fr;06 73 61 41 28;2017-07-24;62700;FR76 0163 2870 8317 2788 9579 868
+EMP021;Charpentier;Pénélope;Commercial;C02;penelope.charpentier@agridome-exemple.fr;06 67 30 70 67;2023-09-19;38200;FR76 3487 3471 4345 5812 2362 316
+EMP022;Rey;Dominique;Commercial;C02;dominique.rey@agridome-exemple.fr;06 62 52 79 69;2021-06-17;40800;FR76 0366 9096 7054 6688 9373 467
+EMP023;Lopes;Alex;Commercial;C02;alex.lopes@agridome-exemple.fr;06 13 59 53 95;2013-08-12;45100;FR76 6272 9806 9901 6272 0465 375
+EMP024;Marchal;Victoire;Magasinier;C02;victoire.marchal@agridome-exemple.fr;06 53 58 45 63;2008-02-03;27000;FR76 1708 0531 0033 0923 2719 374
+EMP025;Lacroix;Adrienne;Magasinier;C02;adrienne.lacroix@agridome-exemple.fr;06 57 31 87 87;2017-09-24;30800;FR76 1241 9049 6631 9314 9190 586
+EMP026;Normand;Martine;Chef d'atelier;C02;martine.normand@agridome-exemple.fr;06 94 57 18 74;2017-04-24;43300;FR76 5067 1657 2628 4987 7694 531
+EMP027;Bousquet;Julie;Technicien;C02;julie.bousquet@agridome-exemple.fr;06 45 67 41 69;2008-04-02;33200;FR76 5075 2735 4549 4808 3136 783
+EMP028;Moulin;Nathalie;Technicien;C02;nathalie.moulin@agridome-exemple.fr;06 98 70 92 72;2008-02-08;34300;FR76 0143 6349 5788 5685 5744 431
+EMP029;Dupuy;Alex;Technicien;C02;alex.dupuy@agridome-exemple.fr;06 34 50 25 78;2023-10-19;30000;FR76 3374 9894 1343 5240 8240 084
+EMP030;Lagarde;Lucie;Technicien;C02;lucie.lagarde@agridome-exemple.fr;06 99 26 91 72;2015-08-01;28600;FR76 0947 7752 0471 1671 9022 941
+EMP031;Germain;Marianne;Technicien;C02;marianne.germain@agridome-exemple.fr;06 41 25 81 63;2021-01-04;30600;FR76 8677 4964 9909 1334 1232 812
+EMP032;Lefèvre;Philippine;Directeur de site;C03;philippine.lefevre@agridome-exemple.fr;06 10 62 67 98;2009-05-09;61700;FR76 7403 4471 3493 6183 2421 024
+EMP033;Gomes;Arthur;Commercial;C03;arthur.gomes@agridome-exemple.fr;06 86 82 46 66;2012-08-15;36000;FR76 7464 8877 1906 5940 1399 049
+EMP034;Lecomte;Christophe;Commercial;C03;christophe.lecomte@agridome-exemple.fr;06 15 32 70 76;2022-05-07;44600;FR76 7429 6717 5655 1256 7468 071
+EMP035;Wagner;Hélène;Commercial;C03;helene.wagner@agridome-exemple.fr;06 50 42 51 24;2010-12-24;46600;FR76 6808 7603 8597 7034 8247 710
+EMP036;Didier;Marcelle;Magasinier;C03;marcelle.didier@agridome-exemple.fr;06 90 87 40 30;2012-07-07;27500;FR76 8086 1317 1274 8467 7378 263
+EMP037;Albert;Lucy;Chef d'atelier;C03;lucy.albert@agridome-exemple.fr;06 86 75 27 18;2007-09-19;40200;FR76 6584 0449 9727 8755 8867 533
+EMP038;Hoarau;Guillaume;Technicien;C03;guillaume.hoarau@agridome-exemple.fr;06 83 59 39 62;2019-02-25;27700;FR76 5766 2702 8951 7187 0262 174
+EMP039;Charles;Élise;Technicien;C03;elise.charles@agridome-exemple.fr;06 53 89 98 60;2019-03-11;28300;FR76 5865 7809 1343 1611 7240 050
+EMP040;Guillon;Aurélie;Technicien;C03;aurelie.guillon@agridome-exemple.fr;06 47 55 57 65;2012-08-03;29300;FR76 3869 2221 9693 7923 7474 074
+EMP041;Dos Santos;Matthieu;Technicien;C03;matthieu.dos-santos@agridome-exemple.fr;06 96 79 30 19;2014-09-06;34200;FR76 5946 4743 6713 6959 4406 409
+EMP042;Faivre;Éric;Technicien;C03;eric.faivre@agridome-exemple.fr;06 97 16 87 73;2005-11-23;31600;FR76 3953 3942 1047 0952 1456 232
+EMP043;Brunet;Frédéric;Directeur de site;C04;frederic.brunet@agridome-exemple.fr;06 79 56 77 74;2016-12-02;56400;FR76 2474 5171 2368 5160 4817 549
+EMP044;Bazin;Sophie;Commercial;C04;sophie.bazin@agridome-exemple.fr;06 58 91 57 23;2013-01-07;45000;FR76 3709 8593 1746 1200 4711 382
+EMP045;Collin;Christophe;Commercial;C04;christophe.collin@agridome-exemple.fr;06 59 68 57 95;2012-04-01;46100;FR76 8692 6179 6405 3773 5158 506
+EMP046;Evrard;Chantal;Magasinier;C04;chantal.evrard@agridome-exemple.fr;06 45 34 25 68;2009-10-11;25700;FR76 3900 5329 3183 9335 2904 228
+EMP047;Dubois;Françoise;Chef d'atelier;C04;francoise.dubois@agridome-exemple.fr;06 42 32 24 94;2017-12-03;45000;FR76 0205 3950 2402 6811 7758 917
+EMP048;Normand;Gabriel;Technicien;C04;gabriel.normand@agridome-exemple.fr;06 74 38 88 15;2021-10-22;35500;FR76 4700 7661 7711 5921 2499 856
+EMP049;Da Costa;Odette;Technicien;C04;odette.da-costa@agridome-exemple.fr;06 86 77 47 68;2019-08-08;35200;FR76 9611 8367 3657 6615 6545 271
+EMP050;Marie;Zacharie;Technicien;C04;zacharie.marie@agridome-exemple.fr;06 21 20 21 65;2010-07-30;28500;FR76 5280 9885 1656 0494 5198 327
+EMP051;De Sousa;Hugues;Technicien;C04;hugues.de-sousa@agridome-exemple.fr;06 38 23 54 81;2005-01-23;33000;FR76 1493 6899 8094 0244 5502 296
